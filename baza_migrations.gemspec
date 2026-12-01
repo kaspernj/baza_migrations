@@ -29,7 +29,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency("jdbc-sqlite3".freeze, [">= 0".freeze])
   s.add_development_dependency("sqlite3".freeze, ["1.4.4"])
   s.add_development_dependency("wref".freeze, ["= 0.0.8"])
-  s.add_development_dependency "rubocop", "1.75.1"
+  s.add_development_dependency "rubocop", "1.93.0"
   s.add_development_dependency "rubocop-performance"
   s.add_development_dependency "rubocop-rake"
   s.add_development_dependency "rubocop-rspec"
